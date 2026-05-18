@@ -1,0 +1,8 @@
+server:
+  port: 1224
+
+contract:
+  address: "0x85f2c92b75533789d36421b3be13be1f2deede2d"
+
+webase:
+  URL: "http://localhost:5002/WeBASE-Front/trans/handle"
